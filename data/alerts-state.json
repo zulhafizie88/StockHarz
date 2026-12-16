@@ -3,6 +3,8 @@
   "hit": false
  },
  "fac13at5": {
-  "hit": false
+  "hit": true,
+  "at": "2026-12-16T06:13:05.094Z",
+  "price": 119.22
  }
 }
